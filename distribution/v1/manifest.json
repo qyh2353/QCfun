@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": "20261219T092334Z",
-  "generatedAt": "2026-12-19T09:23:34.162572+00:00",
+  "revision": "20261220T093121Z",
+  "generatedAt": "2026-12-20T09:31:21.211242+00:00",
   "description": "Public rule index metadata only. No user data, credentials, admin data or media files.",
   "libraries": [
     {
@@ -9,7 +9,7 @@
       "name": "Kazumi 官方库",
       "repository": "https://github.com/Predidit/KazumiRules",
       "base": "https://raw.githubusercontent.com/Predidit/KazumiRules/main",
-      "fetchedAt": "2026-12-19T09:23:33.724045+00:00",
+      "fetchedAt": "2026-12-20T09:31:20.572894+00:00",
       "index": [
         {
           "name": "7sefun",
@@ -93,7 +93,7 @@
       "name": "ChouChiu 社区归档",
       "repository": "https://github.com/ChouChiu/KazumiRules",
       "base": "https://raw.githubusercontent.com/ChouChiu/KazumiRules/main",
-      "fetchedAt": "2026-12-19T09:23:33.830134+00:00",
+      "fetchedAt": "2026-12-20T09:31:20.722376+00:00",
       "index": [
         {
           "name": "7sefun",
@@ -197,7 +197,7 @@
       "name": "xiaojumaow 社区归档",
       "repository": "https://github.com/xiaojumaow/KazumiRules",
       "base": "https://raw.githubusercontent.com/xiaojumaow/KazumiRules/main",
-      "fetchedAt": "2026-12-19T09:23:33.930878+00:00",
+      "fetchedAt": "2026-12-20T09:31:20.900144+00:00",
       "index": [
         {
           "name": "295yhw",
@@ -301,7 +301,7 @@
       "name": "qldwj 动漫规则库",
       "repository": "https://github.com/qldwj/Kazuminb6Rules",
       "base": "https://raw.githubusercontent.com/qldwj/Kazuminb6Rules/main",
-      "fetchedAt": "2026-12-19T09:23:34.005713+00:00",
+      "fetchedAt": "2026-12-20T09:31:20.979051+00:00",
       "index": [
         {
           "name": "7sefun",
