@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": "20261225T104518Z",
-  "generatedAt": "2026-12-25T10:45:18.777759+00:00",
+  "revision": "20261226T101507Z",
+  "generatedAt": "2026-12-26T10:15:07.732767+00:00",
   "description": "Public rule index metadata only. No user data, credentials, admin data or media files.",
   "libraries": [
     {
@@ -88,7 +88,7 @@
       "name": "ChouChiu 社区归档",
       "repository": "https://github.com/ChouChiu/KazumiRules",
       "base": "https://raw.githubusercontent.com/ChouChiu/KazumiRules/main",
-      "fetchedAt": "2026-12-25T10:45:18.580548+00:00",
+      "fetchedAt": "2026-12-26T10:15:07.455203+00:00",
       "index": [
         {
           "name": "7sefun",
@@ -192,7 +192,7 @@
       "name": "xiaojumaow 社区归档",
       "repository": "https://github.com/xiaojumaow/KazumiRules",
       "base": "https://raw.githubusercontent.com/xiaojumaow/KazumiRules/main",
-      "fetchedAt": "2026-12-25T10:45:18.638404+00:00",
+      "fetchedAt": "2026-12-26T10:15:07.647265+00:00",
       "index": [
         {
           "name": "295yhw",
